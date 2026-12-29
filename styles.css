@@ -37,3 +37,16 @@
 .r3c2 {
   background-color: yellowgreen;
 }
+
+@media (min-width: 768px) {
+  .r1c1 {
+    flex: 0 0 200px;
+    max-width: 200px;
+  }
+
+  .r1c2 {
+    flex: 0 0 400px;
+    max-width: 400px;
+  }
+}
+
